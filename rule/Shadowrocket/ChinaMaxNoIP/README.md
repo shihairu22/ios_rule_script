@@ -15,16 +15,16 @@ ChinaMax排除相关IP规则版本
 
 ## 规则统计
 
-最后更新时间：2026-10-18 04:01:19
+最后更新时间：2026-10-28 05:43:28
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
-| DOMAIN | 269  | 
+| DOMAIN | 270  | 
 | DOMAIN-KEYWORD | 13  | 
-| DOMAIN-SUFFIX | 110149  | 
+| DOMAIN-SUFFIX | 109881  | 
 | USER-AGENT | 65  | 
-| TOTAL | 110496  | 
+| TOTAL | 110229  | 
 
 
 ## Shadowrocket 

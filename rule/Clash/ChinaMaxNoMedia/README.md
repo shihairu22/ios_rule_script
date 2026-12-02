@@ -12,19 +12,19 @@ ChinaMaxNoMedia规则由《RULE GENERATOR 规则生成器》自动生成。
 
 ## 规则统计
 
-最后更新时间：2026-10-18 04:01:52
+最后更新时间：2026-10-28 05:43:48
 
 各类型规则统计：
 | 类型 | 数量(条)  | 
 | ---- | ----  |
-| DOMAIN | 269  | 
+| DOMAIN | 270  | 
 | DOMAIN-KEYWORD | 11  | 
-| DOMAIN-SUFFIX | 110041  | 
+| DOMAIN-SUFFIX | 109773  | 
 | IP-ASN | 1  | 
-| IP-CIDR | 8246  | 
-| IP-CIDR6 | 4311  | 
+| IP-CIDR | 8244  | 
+| IP-CIDR6 | 4312  | 
 | PROCESS-NAME | 14  | 
-| TOTAL | 122893  | 
+| TOTAL | 122625  | 
 
 
 ## Clash 
